@@ -1,4 +1,6 @@
 # MVP List
+JEFFLIX is a NETFLIX clone that allows users to browse films, and add them to their watch list.
+
 ### 1. Hosting on Heroku (02/08/2021)
 ### 2. User Authentication (02/10/2021, 2 days)
 * Allow users to sign up, log in, and log out
