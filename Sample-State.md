@@ -92,8 +92,7 @@
   },
   errors: {
     email: ["Sorry, we can't find an account with this email address. Please try again or create a new account"],
-    password: ["Incorrect password. Please try again."],
-    sessionErrors: []
+    password: ["Incorrect password. Please try again."]
   }
 }
 ```
