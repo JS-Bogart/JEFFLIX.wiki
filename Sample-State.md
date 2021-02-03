@@ -2,18 +2,18 @@
 {
   entities: {
     users: {},
-    posts: {}
+    movies: {}
   },
   session: {
     currentUser: 1
   },
   ui: {
-    modalOpen: true
+    loading: true/false,
+    modal: true/false
   },
   errors: {
     userErrors: [],
-    sessionErrors: [],
-    postErrors: []
+    sessionErrors: []
   }
 }
 ```
