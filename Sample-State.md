@@ -28,8 +28,8 @@
       42: {
         id: 42,
         title: "Come and See",
-        year: 1985
-        synopsis: "Watch it and see."
+        year: 1985,
+        synopsis: "Watch it and see.",
         director_id: 12
       }
     },
@@ -61,9 +61,27 @@
         genre: "Italian Neorealist"
       }
     },
-    castings: {},
-    movie_genres: {},
-    my_list: {}
+    castings: {
+      4: {
+        id: 4,
+        actor_id: 76,
+        movie_id: 82
+      }
+    },
+    movie_genres: {
+      90: {
+        id: 90,
+        actor_id: 52,
+        movie_id: 56
+      }
+    },
+    my_list: {
+      21: {
+        id: 21,
+        actor_id: 7,
+        movie_id: 11
+      }
+    }
   },
   session: {
     currentUser: 42
