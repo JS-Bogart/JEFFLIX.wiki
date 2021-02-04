@@ -14,9 +14,9 @@
 ### Genres
 * GET /api/genres - Get genres to display on movies
 ### Castings
-* GET /api/
+* GET /api/actors - Get actor names to display on movies
 ### Movie-Genres
-* GET /api/
+* GET /api/genres - Get genres to display on movies
 ### MyList
 * GET /api/my_list - Displays a user's list
 * POST /api/my_list/ - Add film to list
