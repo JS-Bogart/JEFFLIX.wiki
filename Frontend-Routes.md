@@ -12,6 +12,7 @@
 * /browse/genre/:genreId
   * GenreShow
     * MovieIndex
+      * MovieIndexItem
 * /search
   * ???
 * /mylist
