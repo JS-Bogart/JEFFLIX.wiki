@@ -16,8 +16,8 @@ JEFFLIX is a NETFLIX clone that allows users to browse films, and add them to th
 * Displays films sorted into genres on main page
 * Genre list on main page
 * Movies on genre page sorted into sub genres
-### 5. Search (02/16/2021, 2 days)
-* Search for movies by title, date, lead actors, director, or genre tags
-### 6. MyList (02/18/2021, 2 days)
+### 5. MyList (02/16/2021, 2 days)
 * Logged in users can add and remove films to and from their MyList page
-### 7. Production README (02/19/2021)
+### 6. Search (02/18/2021, 2 days)
+* Search for movies by title, date, lead actors, director, or genre tags
+### 7. Production README (02/19/2021, 0.5 days)
