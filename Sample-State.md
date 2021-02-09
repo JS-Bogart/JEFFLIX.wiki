@@ -19,7 +19,7 @@
         title: "Casablanca",
         year: 1942,
         synopsis: "You don't need to know what it's about. It's a perfect movie. Just watch it.",
-        imageUrl: "../../app/assets/posters/poster1423.jpeg"
+        imageUrl: "../../app/assets/posters/poster1423.jpeg",
         videoUrl: "../../app/assets/trailers/trailer1423.mp4"
       },
       42: {
@@ -27,7 +27,7 @@
         title: "Come and See",
         year: 1985,
         synopsis: "Watch it and see.",
-        imageUrl: "../../app/assets/posters/poster163.jpeg"
+        imageUrl: "../../app/assets/posters/poster163.jpeg",
         videoUrl: "../../app/assets/trailers/trailer163.mp4"
       }
     },
