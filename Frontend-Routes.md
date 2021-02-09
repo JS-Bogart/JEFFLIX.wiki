@@ -1,19 +1,21 @@
 # Frontend Routes
-* /
-  * Splash
-* /login
-  * SessionForm
-* /signup
-  * SessionForm
-* /browse
-  * GenreIndex
-    * MovieIndex
-      * MovieIndexItem
-* /browse/genre/:genreId
-  * GenreShow
-    * MovieIndex
-      * MovieIndexItem
-* /search
-  * ???
-* /mylist
-  * MyListShow
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/browse`
+  * `GenreIndex`
+    * `MovieIndex`
+      * `MovieIndexItem`
+* `/browse/genre/:genreId`
+  * `GenreShow`
+    * `MovieIndex`
+      * `MovieIndexItem`
+* `/watch`
+  * `MovieShow`
+* `/search`
+  * `SearchIndex`
+* `/mylist`
+  * `MyListShow`
