@@ -13,7 +13,7 @@
   * `GenreShow`
     * `MovieIndex`
       * `MovieIndexItem`
-* `/watch`
+* `/watch/:movieId`
   * `MovieShow`
 * `/search`
   * `SearchIndex`
