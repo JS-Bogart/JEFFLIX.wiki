@@ -14,5 +14,5 @@
 ### `MyList`
 * `POST /api/my_list/` - Add film to list
 * `DELETE /api/my_list/:id` - Remove film from list
-### Search
+### `Search`
 * `GET /api/movies` - Gets search results
